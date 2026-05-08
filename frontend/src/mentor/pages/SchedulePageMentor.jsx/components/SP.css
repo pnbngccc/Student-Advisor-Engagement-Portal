@@ -1,0 +1,18 @@
+.react-time-picker__clock {
+  z-index: 10000 !important;
+}
+
+.react-time-picker__clock--open {
+  position: absolute !important;
+  z-index: 10000 !important;
+}
+
+.react-time-picker__wrapper {
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
+.react-clock {
+  z-index: 10000 !important;
+}

@@ -1,0 +1,40 @@
+.filter-controls.filter-split {
+  justify-content: space-between !important;
+  align-items: center;
+  flex-direction: row !important;
+  display: flex;
+}
+
+.filter-controls.filter-split .filter-right {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 992px) {
+  .filter-controls.filter-split {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+
+  .filter-controls.filter-split .filter-left,
+  .filter-controls.filter-split .filter-right {
+    width: 100% !important;
+  }
+
+  .filter-controls.filter-split .btn-group {
+    display: flex;
+    width: 100%;
+  }
+
+  .filter-controls.filter-split .btn-group .btn {
+    flex: 1;
+    width: 50%;
+  }
+
+  .filter-controls.filter-split .filter-right input,
+  .filter-controls.filter-split .filter-right .input-group {
+    width: 100% !important;
+    min-width: unset !important;
+  }
+}

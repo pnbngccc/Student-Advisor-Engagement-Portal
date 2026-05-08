@@ -1,0 +1,26 @@
+.navbar {
+  backdrop-filter: saturate(180%) blur(8px);
+  background: rgba(255, 255, 255, 0.8) !important;
+  border-bottom: 1px solid #eef0f4;
+}
+.notification-dropdown {
+  max-height: 300px;
+  overflow-y: hidden;
+  transition: all 0.3s;
+}
+
+
+.notification-dropdown:hover {
+  overflow-y: auto;
+}
+.notification-dropdown .dropdown-item {
+  transition: background-color 0.2s ease;
+}
+
+.notification-dropdown .dropdown-item:hover {
+  background-color: #f1f3f5;
+}
+.notification-unread {
+  background-color: #e4e6e863 !important;
+  transition: background-color 0.3s ease;
+}

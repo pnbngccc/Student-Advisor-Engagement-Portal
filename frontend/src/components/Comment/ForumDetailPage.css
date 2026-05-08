@@ -1,0 +1,148 @@
+.comment-list-wrapper {
+  max-height: 400px;
+  overflow-y: hidden;
+  transition: all 0.3s ease;
+}
+
+.comment-list-wrapper:hover {
+  overflow-y: auto;
+}
+
+.comment-list-wrapper::-webkit-scrollbar {
+  width: 6px;
+}
+
+.comment-list-wrapper::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 3px;
+}
+
+.comment-list-wrapper::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.comment-list-wrapper:not(:hover)::-webkit-scrollbar-thumb {
+  background: transparent;
+}
+
+.comment-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.comment-item:last-child {
+  margin-bottom: 0;
+}
+
+.comment-item > img,
+.reply-item > img,
+.reply-box > img,
+.comment-input > img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.comment-content {
+  flex-grow: 1;
+}
+
+.comment-bubble,
+.reply-bubble {
+  background-color: #f0f2f5;
+  border-radius: 18px;
+  padding: 8px 12px;
+  display: inline-block;
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+.comment-bubble .comment-author,
+.reply-bubble .comment-author {
+  font-weight: 600;
+  color: #050505;
+  margin-right: 4px;
+  font-size: 14px;
+}
+
+.comment-bubble .comment-text,
+.reply-bubble .comment-text {
+  margin: 0;
+  font-size: 15px;
+  color: #1c1e21;
+}
+
+.reply-item {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 8px;
+  margin-left: 30px;
+  position: relative;
+  padding-left: 10px;
+}
+
+.reply-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background-color: #ddd;
+  border-radius: 1px;
+}
+
+.reply-box,
+.comment-input {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin-top: 10px;
+  padding: 5px 0;
+}
+
+.reply-box {
+  margin-left: 50px;
+}
+
+.reply-box textarea,
+.comment-input textarea {
+  flex: 1;
+  border-radius: 18px;
+  border: none;
+  background-color: #f0f2f5;
+  padding: 8px 14px;
+  resize: none;
+  min-height: 36px;
+  max-height: 100px;
+  overflow-y: auto;
+}
+
+.reply-box textarea:focus,
+.comment-input textarea:focus {
+  outline: none;
+  background-color: #e4e6eb;
+}
+
+.reply-icons,
+.comment-input-icons {
+  display: flex;
+  gap: 10px;
+  font-size: 18px;
+  color: #65676b;
+  padding-bottom: 5px;
+}
+
+.reply-icons i,
+.comment-input-icons i {
+  cursor: pointer;
+}
+
+.reply-icons i:hover,
+.comment-input-icons i:hover {
+  color: #1c1e21;
+}

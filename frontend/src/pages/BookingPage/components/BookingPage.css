@@ -1,0 +1,4 @@
+.form-select:focus,
+.form-control:focus {
+  box-shadow: none !important;
+}

@@ -1,0 +1,77 @@
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto;
+  background: #f5f6fa;
+  margin-left: 0;
+  transition: margin-left 0.3s ease;
+}
+
+
+body.sidebar-mobile-open {
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #39653c;
+  color: #fff;
+  z-index: 1030;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+.sidebar .nav-link {
+  color: #cfd9ff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin: 4px 12px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+.sidebar .brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.submenu {
+  padding-left: 20px;
+}
+.submenu .nav-link {
+  padding-left: 40px;
+}
+
+@media (max-width: 991.98px) {
+  .sidebar {
+    left: -240px;
+  }
+
+  .sidebar.open {
+    left: 0;
+    z-index: 1045;
+  }
+
+  .sidebar-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1041;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .sidebar .brand {
+    font-size: 1.1rem;
+    padding: 15px;
+  }
+}

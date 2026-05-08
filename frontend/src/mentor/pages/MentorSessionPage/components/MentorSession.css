@@ -1,0 +1,47 @@
+.filter-controls.filter-split {
+  justify-content: space-between !important;
+  align-items: center;
+  flex-direction: row !important;
+}
+
+.filter-controls.filter-split .filter-right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+@media (max-width: 992px) {
+  .filter-controls.filter-split {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+
+  .filter-controls.filter-split .filter-left,
+  .filter-controls.filter-split .filter-right {
+    width: 100% !important;
+  }
+
+  .filter-controls.filter-split .filter-right {
+    display: flex;
+    flex-direction: column;
+    gap: 10px !important;
+  }
+
+  .filter-controls.filter-split .btn-group {
+    display: flex;
+    width: 100%;
+  }
+
+  .filter-controls.filter-split .btn-group .btn {
+    flex: 1;
+    width: 50%;
+  }
+
+  .filter-controls.filter-split .filter-right .form-select,
+  .filter-controls.filter-split .filter-right .btn {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+  }
+}

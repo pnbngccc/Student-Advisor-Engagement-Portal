@@ -1,0 +1,19 @@
+.accordion-button {
+  background-color: #fff;
+  color: #212529;
+  font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #e6f7ec !important;
+  color: #2e7d32 !important;
+}
+
+.accordion-body {
+  background: #fff !important;
+  color: #6c757d;
+}
+
+.accordion-button:focus {
+  box-shadow: none !important;
+}

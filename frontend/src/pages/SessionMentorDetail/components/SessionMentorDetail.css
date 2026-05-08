@@ -1,0 +1,9 @@
+.btn:disabled,
+.btn[disabled] {
+  opacity: 0.5 !important;
+  pointer-events: none !important;
+  box-shadow: none !important;
+  color: #6c757d !important;
+  border-color: #ccc !important;
+  background-color: #f8f9fa !important;
+}

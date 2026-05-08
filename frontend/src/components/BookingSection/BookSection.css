@@ -1,0 +1,26 @@
+.step-badge-lg {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 0.85rem;
+  background: #e9ecef;
+  color: #6c757d;
+}
+
+.step-badge-lg.active {
+  background: #16a34a;
+  color: #fff;
+}
+
+.step-badge-lg.muted {
+  background-color: #e9ecef; 
+  color: #6c757d; 
+}
+.booking-section {
+  background: url("/image/bg-booking.jpg") no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed; 
+  color: white;
+}

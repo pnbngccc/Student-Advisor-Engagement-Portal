@@ -1,0 +1,11 @@
+.role-group {
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+}
+
+.role-btn {
+  min-width: 130px;
+  white-space: nowrap;
+  text-align: center;
+}

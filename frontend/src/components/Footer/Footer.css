@@ -1,0 +1,19 @@
+.footer a {
+  text-decoration: none;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: #198754 !important;
+}
+
+.footer .social-icons a {
+  font-size: 1.1rem;
+}
+
+.footer hr {
+  opacity: 0.2;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
